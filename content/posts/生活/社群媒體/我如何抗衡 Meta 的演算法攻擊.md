@@ -1,7 +1,7 @@
 ---
 title: Meta 我跟你沒完沒了
 tags: []
-slug: fuck-you-meta
+slug: how-bad-is-meta
 categories:
   - thinking
 date: 2026-08-15
@@ -56,8 +56,8 @@ Meta 的三大毒瘤：
 可以去除社群網頁上你不想看到的東西，支援大多數社群網頁（YouTube, Facebook, Instagram...)。有 Chromium 為底的（Brave...），和 Firefox 的版本。
 
 * 電腦網頁：\
-  ![Screenshot 2026-08-16 at 10.24.59 AM.png](/images/%E7%94%9F%E6%B4%BB/%E7%A4%BE%E7%BE%A4%E5%AA%92%E9%AB%94/img/2026/Meta%20%E6%88%91%E8%B7%9F%E4%BD%A0%E6%B2%92%E5%AE%8C%E6%B2%92%E4%BA%86/Screenshot%202026-08-16%20at%2010.24.59%20AM.png)
+  ![Screenshot 2026-08-16 at 10.24.59 AM.png](/images/%E7%94%9F%E6%B4%BB/%E7%A4%BE%E7%BE%A4%E5%AA%92%E9%AB%94/img/2026/%E6%88%91%E5%A6%82%E4%BD%95%E6%8A%97%E8%A1%A1%20Meta%20%E7%9A%84%E6%BC%94%E7%AE%97%E6%B3%95%E6%94%BB%E6%93%8A/Screenshot%202026-08-16%20at%2010.24.59%20AM.png)
 * 手機網頁 (Firefox)：\
-  ![Screenshot\_20260816-102314 2.png](/images/%E7%94%9F%E6%B4%BB/%E7%A4%BE%E7%BE%A4%E5%AA%92%E9%AB%94/img/2026/Meta%20%E6%88%91%E8%B7%9F%E4%BD%A0%E6%B2%92%E5%AE%8C%E6%B2%92%E4%BA%86/Screenshot_20260816-102314%202.png)
+  ![Screenshot\_20260816-102314 2.png](/images/%E7%94%9F%E6%B4%BB/%E7%A4%BE%E7%BE%A4%E5%AA%92%E9%AB%94/img/2026/%E6%88%91%E5%A6%82%E4%BD%95%E6%8A%97%E8%A1%A1%20Meta%20%E7%9A%84%E6%BC%94%E7%AE%97%E6%B3%95%E6%94%BB%E6%93%8A/Screenshot_20260816-102314%202.png)
 
 我的願望和很多人一樣，就是希望有朝一日能完全刪除 Meta 有關的帳號。
