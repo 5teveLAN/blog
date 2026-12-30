@@ -104,7 +104,7 @@
             <description>&lt;p&gt;以用心程度排序：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;機密分享&lt;/strong&gt; &lt;a href=&#34;https://stevehsiao.com/posts/%E8%AA%B2%E7%A8%8B/%E6%A9%9F%E5%AF%86%E5%88%86%E4%BA%AB/%E4%B8%8A%E8%AA%B2%E5%BF%83%E5%BE%97&#34;&gt;上課心得&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;機密分享&lt;/strong&gt; &lt;a href=&#34;https://stevehsiao.com/posts/%E6%A9%9F%E5%AF%86%E5%88%86%E4%BA%AB/%E4%B8%8A%E8%AA%B2%E5%BF%83%E5%BE%97&#34;&gt;機密分享/上課心得&lt;/a&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;我跟老師說我用 Linux 後，開放我用其他軟體做。他給了我這個大的彈性，那我就要好好做。&lt;a href=&#34;https://github.com/5teveLAN/SecretSharing&#34;&gt;5teveLAN/SecretSharing&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;復仇計畫：我以前上他的課都不認真，害我錯過了很多重要知識。我現在要非常認真上這門課。&lt;/li&gt;
@@ -188,9 +188,22 @@
 &lt;/blockquote&gt;
 &lt;p&gt;資工系精進自己的東西：&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;專研(自認做的東西沒有程度）&lt;/li&gt;
-&lt;li&gt;實習 （正在找下學期實習了）&lt;/li&gt;
-&lt;li&gt;大專生計畫/ 研究&lt;/li&gt;
+&lt;li&gt;專研(自認做的東西沒有程度）
+&lt;ul&gt;
+&lt;li&gt;要自行 improve&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;實習 （正在找下學期實習了）
+&lt;ul&gt;
+&lt;li&gt;面試之後決定不去，下學期要瘋狂上課&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;大專生計畫/ 研究
+&lt;ul&gt;
+&lt;li&gt;專研有個可以延伸研究的&lt;/li&gt;
+&lt;li&gt;可以多找找題目&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;li&gt;系隊 / 比賽(只有一個體驗性質的活動)
 &lt;ul&gt;
 &lt;li&gt;系上競程：我看不上他們，他們也看不上我。沒有連結&lt;/li&gt;
@@ -204,11 +217,56 @@
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;演討會 / 活動&lt;/li&gt;
-&lt;li&gt;Side Project 吧&lt;br&gt;
-一概沒有。而且還沒朋友&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/li&gt;
+&lt;li&gt;Side Project 吧&lt;/li&gt;
+&lt;li&gt;學習同伴&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;
+&lt;ul&gt;
+&lt;li&gt;有找了（軟工、學弟、學長）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;當同學準備推甄時，我超焦慮。但是黃麒然老師都說他大二就準備考試了，因為成績太爛。只要目標決定好就好了。&lt;/p&gt;
 &lt;p&gt;認了吧，我因為以前大一大二太混，又沒有規劃，所以只是個普通學生。現在開始嘗試就好了。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;現在開始規劃，連下學期修課也要好好規劃&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;成績&#34;&gt;成績&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;一定要具體列出來&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;物件導向 61/ 某人說轉學生C&#43;&#43;都不會
+&lt;ul&gt;
+&lt;li&gt;程式設計（二） 99&lt;/li&gt;
+&lt;li&gt;下學期上OO設計樣式&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;進階英文 73
+&lt;ul&gt;
+&lt;li&gt;進階英文 100&lt;/li&gt;
+&lt;li&gt;打算考多益、其他英語活動…&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;資料結構、演算法 65/82
+&lt;ul&gt;
+&lt;li&gt;機密分享不知會幾分，反正我很用心&lt;/li&gt;
+&lt;li&gt;下學期挑戰平行處理&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;FPGA 60 電子電路 72&lt;/li&gt;
+&lt;li&gt;機率與統計 70
+&lt;ul&gt;
+&lt;li&gt;下學期上碩班課&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;微積分 64/78&lt;/li&gt;
+&lt;li&gt;物連網 86/87&lt;/li&gt;
+&lt;li&gt;專題 89&lt;/li&gt;
+&lt;li&gt;TCP/IP 68&lt;/li&gt;
+&lt;li&gt;作業系統 85/ UNIX 86&lt;/li&gt;
+&lt;li&gt;Python開源程式（實則教AI、深度學習） 63&lt;/li&gt;
+&lt;li&gt;網路入侵偵測 85&lt;/li&gt;
+&lt;li&gt;離散數學 87&lt;/li&gt;
+&lt;/ul&gt;
 &lt;div class=&#34;footnotes&#34; role=&#34;doc-endnotes&#34;&gt;
 &lt;hr&gt;
 &lt;ol&gt;
