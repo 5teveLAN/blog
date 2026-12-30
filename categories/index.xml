@@ -252,18 +252,57 @@
 &lt;li&gt;下學期挑戰平行處理&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;FPGA 60 電子電路 72&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h4 id=&#34;還沒雪恥&#34;&gt;還沒雪恥&lt;/h4&gt;
+&lt;p&gt;靠修課雪恥：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;FPGA 60 電子電路 72
+&lt;ul&gt;
+&lt;li&gt;上課？&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;li&gt;機率與統計 70
 &lt;ul&gt;
 &lt;li&gt;下學期上碩班課&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;li&gt;微積分 64/78&lt;/li&gt;
-&lt;li&gt;物連網 86/87&lt;/li&gt;
-&lt;li&gt;專題 89&lt;/li&gt;
-&lt;li&gt;TCP/IP 68&lt;/li&gt;
-&lt;li&gt;作業系統 85/ UNIX 86&lt;/li&gt;
-&lt;li&gt;Python開源程式（實則教AI、深度學習） 63&lt;/li&gt;
+&lt;li&gt;微積分 64/78
+&lt;ul&gt;
+&lt;li&gt;工程數學？&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;靠專案雪恥：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;物連網 86/87
+&lt;ul&gt;
+&lt;li&gt;預計raspi裸機開發&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;專題 89
+&lt;ul&gt;
+&lt;li&gt;補足驗證與實驗&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;作業系統 85/ UNIX 86
+&lt;ul&gt;
+&lt;li&gt;自幹作業系統&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;TCP/IP 68
+&lt;ul&gt;
+&lt;li&gt;自學？&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Python開源程式（實則教AI、深度學習） 63
+&lt;ul&gt;
+&lt;li&gt;上課 or 自學&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;尚無規劃：&lt;/p&gt;
+&lt;ul&gt;
 &lt;li&gt;網路入侵偵測 85&lt;/li&gt;
 &lt;li&gt;離散數學 87&lt;/li&gt;
 &lt;/ul&gt;
